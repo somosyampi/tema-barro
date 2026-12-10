@@ -1,0 +1,95 @@
+{
+  "name": "Barro",
+  "version": "1.0.0",
+  "model": 2,
+  "hosts": {
+    "frame": [
+      "https://www.youtube-nocookie.com"
+    ],
+    "img": [
+      "https://i.ytimg.com"
+    ]
+  },
+  "catalog": {
+    "description": "Tema autoral para marcas de feito à mão: cerâmica, velas, papelaria, café e cosmética natural. Papel com textura, colagens, sublinhados à mão e selos contam a história de quem faz, com página de produto editorial, seções de processo e de presente e landing pages que vendem.",
+    "highlights": [
+      "Para marcas de feito à mão: cerâmica, velas, papelaria, café e cosmética",
+      "Textura de papel, colagens, sublinhados à mão e selos, sem foto de banco",
+      "Página de produto editorial, com a história da peça e a ficha de materiais",
+      "Etapas do processo, quem faz, presente, garantia e comparativo",
+      "Landing pages com depoimentos em bilhetes e barra de compra fixa",
+      "Três estilos prontos: Argila, Anil e Carvão",
+      "Cabeçalho, card, produto, galeria, filtros e sacola em vários estilos",
+      "Parcelas e Pix no card, cashback, kits e desconto por quantidade"
+    ],
+    "segments": [
+      "casa-e-decoracao",
+      "alimentos-e-bebidas",
+      "bem-estar"
+    ],
+    "features": [
+      "contagem-regressiva",
+      "lookbook",
+      "comparativo",
+      "tela-cheia",
+      "cabecalho-fixo",
+      "segunda-foto",
+      "perguntas-frequentes",
+      "filtros-sem-recarregar",
+      "busca-com-sugestoes",
+      "compra-rapida",
+      "formatos-de-carrinho",
+      "layouts-de-galeria",
+      "barra-de-compra-fixa",
+      "video-do-produto",
+      "cashback",
+      "preco-por-quantidade",
+      "compre-junto",
+      "avaliacoes-e-perguntas",
+      "estoque-baixo",
+      "depoimentos",
+      "landing-pages",
+      "estilos-prontos"
+    ],
+    "changes": [
+      "Primeira versão do Barro, com textura de papel, colagens, selos e sublinhados feitos à mão.",
+      "Página de produto editorial, seções de processo, de presente e de garantia e landing pages com comparativo e barra de compra fixa.",
+      "Três estilos prontos: Argila, Anil e Carvão."
+    ],
+    "demo": "https://tema-barro.yampi-store.com",
+    "images": [
+      {
+        "src": "catalogo/inicio-computador.webp",
+        "alt": "Página inicial no computador, com o banner em colagem de fotos coladas com fita, o selo redondo e a faixa de vantagens"
+      },
+      {
+        "src": "catalogo/inicio-celular.webp",
+        "alt": "Página inicial no celular, com o título sublinhado à mão e a colagem abaixo do texto"
+      },
+      {
+        "src": "catalogo/produto-computador.webp",
+        "alt": "Página de produto no computador, no layout editorial: o nome no alto, a foto em moldura de papel e a compra num cartão"
+      },
+      {
+        "src": "catalogo/produto-celular.webp",
+        "alt": "Página de produto no celular, com a foto, o preço no Pix e a numeração"
+      },
+      {
+        "src": "catalogo/categoria-computador.webp",
+        "alt": "Categoria Bolsas no computador, com as subcategorias em etiquetas e os cards em moldura de papel"
+      },
+      {
+        "src": "catalogo/categoria-celular.webp",
+        "alt": "Categoria Bolsas no celular, com dois cards por linha"
+      },
+      {
+        "src": "catalogo/landing-computador.webp",
+        "alt": "Landing page no computador, com a faixa de vantagens, a foto do produto e a compra num cartão de papel"
+      },
+      {
+        "src": "catalogo/landing-celular.webp",
+        "alt": "Landing page no celular, com a foto do produto, o preço e o botão de compra"
+      }
+    ]
+  }
+}

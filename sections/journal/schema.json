@@ -1,0 +1,192 @@
+{
+  "name": "Diário do ateliê",
+  "icon": "document-lines",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Diário do ateliê"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "help": "Entre asteriscos, um trecho sai em itálico e sublinhado à mão: Feito à mão, *sem pressa*.",
+      "default": "Anotações *da bancada*"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "entries",
+      "type": "list",
+      "label": "Anotações",
+      "group": "Conteúdo",
+      "max": 6,
+      "fields": [
+        {
+          "id": "date",
+          "type": "text",
+          "label": "Data ou rótulo",
+          "help": "Como \"Março\" ou \"Fornada nº 12\"."
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "label": "Título"
+        },
+        {
+          "id": "text",
+          "type": "textarea",
+          "label": "Texto"
+        },
+        {
+          "id": "image",
+          "type": "image",
+          "label": "Foto"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        },
+        {
+          "id": "link_label",
+          "type": "text",
+          "label": "Texto do link"
+        }
+      ],
+      "default": [
+        {
+          "date": "Fornada da semana",
+          "title": "O forno abriu",
+          "text": "Abrir o forno ainda é o melhor momento do mês. Cada esmalte reage de um jeito, e é aí que as peças ganham personalidade."
+        },
+        {
+          "date": "Bastidores",
+          "title": "Como escolhemos o barro",
+          "text": "Testamos cada lote antes de usar: a cor depois da queima, a textura e a resistência."
+        },
+        {
+          "date": "Para presentear",
+          "title": "O embrulho também é feito à mão",
+          "text": "Papel kraft, barbante e um cartão escrito na hora. É o nosso jeito de entregar a peça como a gente gostaria de receber."
+        }
+      ]
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "notebook",
+          "label": "Caderno aberto"
+        },
+        {
+          "value": "cards",
+          "label": "Fichas coladas"
+        }
+      ],
+      "default": "notebook",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Papel"
+        },
+        {
+          "value": "surface",
+          "label": "Kraft"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Tinta"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "edge",
+      "type": "select",
+      "label": "Bordas",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Retas"
+        },
+        {
+          "value": "torn",
+          "label": "Rasgadas"
+        },
+        {
+          "value": "wave",
+          "label": "Onduladas"
+        }
+      ],
+      "default": "none",
+      "display": "buttons",
+      "visible_if": {
+        "scheme": [
+          "surface",
+          "accent",
+          "contrast"
+        ]
+      },
+      "help": "Com cor própria, a seção ganha as bordas de papel rasgado ou onduladas, em cima e embaixo."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

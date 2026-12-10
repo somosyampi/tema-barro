@@ -1,0 +1,145 @@
+{
+  "name": "Vídeo",
+  "icon": "youtube",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "help": "Entre asteriscos, um trecho sai em itálico e sublinhado à mão: Feito à mão, *sem pressa*."
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "url",
+      "type": "url",
+      "label": "Link do vídeo no YouTube",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "caption",
+      "type": "text",
+      "label": "Legenda",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "width",
+      "type": "select",
+      "label": "Largura",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "contained",
+          "label": "Num quadro"
+        },
+        {
+          "value": "full",
+          "label": "Larga"
+        }
+      ],
+      "default": "contained",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Papel"
+        },
+        {
+          "value": "surface",
+          "label": "Kraft"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Tinta"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "edge",
+      "type": "select",
+      "label": "Bordas",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Retas"
+        },
+        {
+          "value": "torn",
+          "label": "Rasgadas"
+        },
+        {
+          "value": "wave",
+          "label": "Onduladas"
+        }
+      ],
+      "default": "none",
+      "display": "buttons",
+      "visible_if": {
+        "scheme": [
+          "surface",
+          "accent",
+          "contrast"
+        ]
+      },
+      "help": "Com cor própria, a seção ganha as bordas de papel rasgado ou onduladas, em cima e embaixo."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "name": "Feito à mão x em série",
+  "icon": "list-numbers",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Por que feito à mão"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "help": "Entre asteriscos, um trecho sai em itálico e sublinhado à mão: Feito à mão, *sem pressa*.",
+      "default": "O que muda quando *é feito à mão*"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "ours",
+      "type": "text",
+      "label": "Nossa coluna",
+      "group": "Conteúdo",
+      "default": "Feito no ateliê"
+    },
+    {
+      "id": "theirs",
+      "type": "text",
+      "label": "A outra coluna",
+      "group": "Conteúdo",
+      "default": "Feito em série"
+    },
+    {
+      "id": "rows",
+      "type": "list",
+      "label": "Linhas",
+      "group": "Conteúdo",
+      "max": 8,
+      "fields": [
+        {
+          "id": "label",
+          "type": "text",
+          "label": "O que se compara"
+        },
+        {
+          "id": "ours",
+          "type": "text",
+          "label": "Nossa resposta"
+        },
+        {
+          "id": "theirs",
+          "type": "text",
+          "label": "A outra resposta"
+        }
+      ],
+      "default": [
+        {
+          "label": "Quem faz",
+          "ours": "Uma pessoa, do começo ao fim",
+          "theirs": "Uma linha de produção"
+        },
+        {
+          "label": "Quantidade",
+          "ours": "Lotes pequenos",
+          "theirs": "Milhares iguais"
+        },
+        {
+          "label": "Cada peça",
+          "ours": "Única, com marcas da mão",
+          "theirs": "Idêntica à anterior"
+        },
+        {
+          "label": "Embalagem",
+          "ours": "Embrulhada à mão, com cartão",
+          "theirs": "Caixa padrão"
+        }
+      ],
+      "help": "Compare jeitos de fazer, sem citar marcas: a comparação é com o modo de produção."
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Botão",
+      "default": "Ver as peças"
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "group": "Botão",
+      "help": "Na landing page, vazio, leva ao bloco de compra."
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Alinhamento",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "left",
+          "label": "Esquerda"
+        },
+        {
+          "value": "center",
+          "label": "Centro"
+        }
+      ],
+      "default": "center",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Papel"
+        },
+        {
+          "value": "surface",
+          "label": "Kraft"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Tinta"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "edge",
+      "type": "select",
+      "label": "Bordas",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Retas"
+        },
+        {
+          "value": "torn",
+          "label": "Rasgadas"
+        },
+        {
+          "value": "wave",
+          "label": "Onduladas"
+        }
+      ],
+      "default": "none",
+      "display": "buttons",
+      "visible_if": {
+        "scheme": [
+          "surface",
+          "accent",
+          "contrast"
+        ]
+      },
+      "help": "Com cor própria, a seção ganha as bordas de papel rasgado ou onduladas, em cima e embaixo."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "name": "Perguntas frequentes",
+  "icon": "comment",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "help": "Entre asteriscos, um trecho sai em itálico e sublinhado à mão: Feito à mão, *sem pressa*.",
+      "default": "Dúvidas *de quem compra*"
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Se a sua não estiver aqui, chame a gente: quem responde é quem faz."
+    },
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Perguntas",
+      "group": "Conteúdo",
+      "max": 20,
+      "fields": [
+        {
+          "id": "question",
+          "type": "text",
+          "label": "Pergunta"
+        },
+        {
+          "id": "answer",
+          "type": "richtext",
+          "label": "Resposta"
+        }
+      ],
+      "default": [
+        {
+          "question": "As peças são iguais às fotos?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Muito parecidas, mas não idênticas: como tudo é feito à mão, a cor, o formato e as medidas podem variar um pouco. É isso que torna cada peça única."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "Qual é o prazo de envio?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "O prazo de cada peça aparece na página do produto, e o da entrega é calculado no checkout, a partir do seu CEP."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "Vocês embrulham para presente?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Sim. Conte no pedido que é presente e mande o recado: a gente escreve à mão no cartão."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "question": "Como cuido da minha peça?",
+          "answer": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Os cuidados de cada peça estão na página dela. No geral: lave à mão, com sabão neutro, e evite mudanças bruscas de temperatura."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "link_label",
+      "type": "text",
+      "label": "Texto do link de contato",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "link",
+      "type": "url",
+      "label": "Link de contato",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "split",
+          "label": "Título ao lado"
+        },
+        {
+          "value": "stacked",
+          "label": "Título em cima"
+        }
+      ],
+      "default": "split",
+      "display": "buttons"
+    },
+    {
+      "id": "single",
+      "type": "boolean",
+      "label": "Uma resposta aberta por vez",
+      "group": "Layout",
+      "default": true
+    },
+    {
+      "id": "first_open",
+      "type": "boolean",
+      "label": "Primeira pergunta aberta",
+      "group": "Layout",
+      "default": false
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Papel"
+        },
+        {
+          "value": "surface",
+          "label": "Kraft"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Tinta"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "edge",
+      "type": "select",
+      "label": "Bordas",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Retas"
+        },
+        {
+          "value": "torn",
+          "label": "Rasgadas"
+        },
+        {
+          "value": "wave",
+          "label": "Onduladas"
+        }
+      ],
+      "default": "none",
+      "display": "buttons",
+      "visible_if": {
+        "scheme": [
+          "surface",
+          "accent",
+          "contrast"
+        ]
+      },
+      "help": "Com cor própria, a seção ganha as bordas de papel rasgado ou onduladas, em cima e embaixo."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "sections": [
+    {
+      "id": "vantagens",
+      "type": "trust-bar",
+      "settings": {
+        "items": [
+          {
+            "icon": "truck",
+            "text": "Enviamos para todo o Brasil"
+          },
+          {
+            "icon": "card",
+            "text": "Parcele no cartão"
+          },
+          {
+            "icon": "gift",
+            "text": "Embrulho para presente"
+          },
+          {
+            "icon": "return",
+            "text": "Devolução em 7 dias"
+          }
+        ]
+      }
+    },
+    {
+      "id": "offer",
+      "type": "kit-offer"
+    },
+    {
+      "id": "guarantees",
+      "type": "kit-guarantees",
+      "settings": {
+        "items": [
+          {
+            "icon": "star",
+            "title": "Feita à mão",
+            "text": "Uma peça de cada vez, no nosso ateliê."
+          },
+          {
+            "icon": "gift",
+            "title": "Embrulho para presente",
+            "text": "Papel kraft, barbante e cartão escrito à mão."
+          },
+          {
+            "icon": "return",
+            "title": "Devolução em 7 dias",
+            "text": "Se não gostar, devolva em até 7 dias após o recebimento."
+          },
+          {
+            "icon": "lock",
+            "title": "Compra segura",
+            "text": "Seus dados protegidos do começo ao fim."
+          }
+        ]
+      }
+    },
+    {
+      "id": "de-perto",
+      "type": "piece-story"
+    },
+    {
+      "id": "etapas",
+      "type": "process"
+    },
+    {
+      "id": "comparativo",
+      "type": "compare",
+      "settings": {
+        "cta_label": "Quero a minha"
+      }
+    },
+    {
+      "id": "reviews",
+      "type": "kit-reviews",
+      "settings": {
+        "title": "Bilhetes de quem recebeu"
+      }
+    },
+    {
+      "id": "presente",
+      "type": "gift",
+      "settings": {
+        "cta_label": "Comprar para presentear"
+      }
+    },
+    {
+      "id": "garantia",
+      "type": "seal",
+      "settings": {
+        "layout": "center"
+      }
+    },
+    {
+      "id": "faq",
+      "type": "kit-faq",
+      "settings": {
+        "title": "Antes de comprar",
+        "items": [
+          {
+            "question": "A peça é igual à da foto?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Muito parecida, mas não idêntica: como é feita à mão, a cor, o formato e as medidas podem variar um pouco. É isso que a torna única."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "question": "Em quanto tempo ela chega?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "O prazo de envio aparece no bloco de compra, e o da entrega é calculado no checkout, a partir do seu CEP."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "question": "Dá para mandar de presente?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Dá. Conte no pedido que é presente e mande o recado: a gente escreve à mão no cartão."
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "question": "E se ela chegar com defeito?",
+            "answer": [
+              {
+                "type": "paragraph",
+                "children": [
+                  {
+                    "text": "Fale com a gente: trocamos a peça ou devolvemos o seu dinheiro."
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "barra",
+      "type": "sticky-buy"
+    }
+  ]
+}

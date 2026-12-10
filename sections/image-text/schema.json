@@ -1,0 +1,251 @@
+{
+  "name": "Imagem com texto",
+  "icon": "text-banners",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "image",
+      "type": "image",
+      "label": "Foto",
+      "group": "Conteúdo",
+      "help": "Vazia, vale a ilustração escolhida abaixo."
+    },
+    {
+      "id": "art",
+      "type": "select",
+      "label": "Ilustração sem foto",
+      "group": "Conteúdo",
+      "options": [
+        {
+          "value": "vase",
+          "label": "Vaso"
+        },
+        {
+          "value": "cup",
+          "label": "Xícara"
+        },
+        {
+          "value": "candle",
+          "label": "Vela"
+        },
+        {
+          "value": "bowls",
+          "label": "Tigelas"
+        },
+        {
+          "value": "notebook",
+          "label": "Caderno"
+        },
+        {
+          "value": "gift",
+          "label": "Presente"
+        }
+      ],
+      "default": "vase"
+    },
+    {
+      "id": "caption",
+      "type": "text",
+      "label": "Legenda da foto",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Conte a história *da sua marca*",
+      "help": "Entre asteriscos, um trecho sai em itálico e sublinhado à mão."
+    },
+    {
+      "id": "text",
+      "type": "richtext",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Fale do que torna as suas peças especiais: o material, o processo, as mãos que fazem."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Botões"
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "group": "Botões"
+    },
+    {
+      "id": "cta2_label",
+      "type": "text",
+      "label": "Texto do link",
+      "group": "Botões"
+    },
+    {
+      "id": "cta2_link",
+      "type": "url",
+      "label": "Link",
+      "group": "Botões"
+    },
+    {
+      "id": "flip",
+      "type": "boolean",
+      "label": "Foto à direita",
+      "group": "Layout",
+      "default": false
+    },
+    {
+      "id": "frame",
+      "type": "select",
+      "label": "Moldura da foto",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "taped",
+          "label": "Colada com fita"
+        },
+        {
+          "value": "arch",
+          "label": "Arco"
+        },
+        {
+          "value": "blob",
+          "label": "Forma orgânica"
+        },
+        {
+          "value": "plain",
+          "label": "Sem moldura"
+        }
+      ],
+      "default": "taped",
+      "display": "buttons"
+    },
+    {
+      "id": "ratio",
+      "type": "select",
+      "label": "Formato da foto",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "portrait",
+          "label": "Retrato"
+        },
+        {
+          "value": "square",
+          "label": "Quadrado"
+        },
+        {
+          "value": "landscape",
+          "label": "Paisagem"
+        }
+      ],
+      "default": "portrait",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Papel"
+        },
+        {
+          "value": "surface",
+          "label": "Kraft"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Tinta"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "edge",
+      "type": "select",
+      "label": "Bordas",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Retas"
+        },
+        {
+          "value": "torn",
+          "label": "Rasgadas"
+        },
+        {
+          "value": "wave",
+          "label": "Onduladas"
+        }
+      ],
+      "default": "none",
+      "display": "buttons",
+      "visible_if": {
+        "scheme": [
+          "surface",
+          "accent",
+          "contrast"
+        ]
+      },
+      "help": "Com cor própria, a seção ganha as bordas de papel rasgado ou onduladas, em cima e embaixo."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

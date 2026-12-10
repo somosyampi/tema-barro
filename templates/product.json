@@ -1,0 +1,37 @@
+{
+  "sections": [
+    {
+      "id": "main",
+      "type": "product-main"
+    },
+    {
+      "id": "barra",
+      "type": "sticky-buy"
+    },
+    {
+      "id": "de-perto",
+      "type": "piece-story"
+    },
+    {
+      "id": "ficha",
+      "type": "product-sheet"
+    },
+    {
+      "id": "combos",
+      "type": "product-combos"
+    },
+    {
+      "id": "garantia",
+      "type": "seal",
+      "settings": {}
+    },
+    {
+      "id": "feedback",
+      "type": "product-feedback"
+    },
+    {
+      "id": "related",
+      "type": "product-related"
+    }
+  ]
+}

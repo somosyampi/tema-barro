@@ -1,0 +1,16 @@
+{
+  "name": "Conteúdo",
+  "icon": "document-lines",
+  "pages": [
+    "page"
+  ],
+  "static": true,
+  "settings": [
+    {
+      "id": "paper",
+      "type": "boolean",
+      "label": "Texto numa folha de papel",
+      "default": true
+    }
+  ]
+}

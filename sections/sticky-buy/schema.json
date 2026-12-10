@@ -1,0 +1,45 @@
+{
+  "name": "Barra de compra fixa",
+  "icon": "cart",
+  "pages": [
+    "product",
+    "landing"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "button",
+      "type": "text",
+      "label": "Texto do botão",
+      "default": "Comprar"
+    },
+    {
+      "id": "show_installments",
+      "type": "boolean",
+      "label": "Parcelas",
+      "default": true
+    },
+    {
+      "id": "show_pix",
+      "type": "boolean",
+      "label": "Preço no Pix",
+      "default": true
+    },
+    {
+      "id": "note",
+      "type": "text",
+      "label": "Recado",
+      "default": "Feita à mão, em lote pequeno",
+      "help": "Uma frase curta ao lado do nome, no computador. Vazio, some."
+    },
+    {
+      "id": "offset",
+      "type": "number",
+      "label": "Aparece depois de rolar (px)",
+      "min": 200,
+      "max": 1600,
+      "step": 100,
+      "default": 700
+    }
+  ]
+}

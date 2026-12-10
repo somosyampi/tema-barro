@@ -1,0 +1,363 @@
+{
+  "name": "Ficha da peça",
+  "icon": "document-lines",
+  "pages": [
+    "product",
+    "landing"
+  ],
+  "limit": 1,
+  "settings": [
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Ficha da peça"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "help": "Entre asteriscos, um trecho sai em itálico e sublinhado à mão: Feito à mão, *sem pressa*.",
+      "default": "Materiais, medidas *e cuidados*"
+    },
+    {
+      "id": "specs",
+      "type": "boolean",
+      "label": "Cartão com os detalhes do produto",
+      "group": "Conteúdo",
+      "default": true,
+      "help": "As especificações do cadastro do produto, como material e medidas. Sem especificações, o cartão some."
+    },
+    {
+      "id": "specs_title",
+      "type": "text",
+      "label": "Título do cartão de detalhes",
+      "group": "Conteúdo",
+      "default": "Medidas e detalhes"
+    },
+    {
+      "id": "specs_empty",
+      "type": "textarea",
+      "label": "Texto sem detalhes",
+      "group": "Conteúdo",
+      "default": "Cada peça é medida depois de pronta. Por ser feita à mão, ela pode variar um pouco de uma para outra.",
+      "help": "No cartão de detalhes, quando o produto não tem especificações. Vazio, o cartão some."
+    },
+    {
+      "id": "cards",
+      "type": "list",
+      "label": "Cartões",
+      "group": "Conteúdo",
+      "max": 4,
+      "fields": [
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Ícone",
+          "options": [
+            {
+              "value": "hand",
+              "label": "Feito à mão",
+              "image": "/icons/hand.svg"
+            },
+            {
+              "value": "vase",
+              "label": "Cerâmica / Vaso",
+              "image": "/icons/vase.svg"
+            },
+            {
+              "value": "flame",
+              "label": "Vela / Forno",
+              "image": "/icons/flame.svg"
+            },
+            {
+              "value": "cup",
+              "label": "Café / Xícara",
+              "image": "/icons/cup.svg"
+            },
+            {
+              "value": "drop",
+              "label": "Cosmético / Gota",
+              "image": "/icons/drop.svg"
+            },
+            {
+              "value": "pen",
+              "label": "Papelaria / Caneta",
+              "image": "/icons/pen.svg"
+            },
+            {
+              "value": "scissors",
+              "label": "Costura / Recorte",
+              "image": "/icons/scissors.svg"
+            },
+            {
+              "value": "sun",
+              "label": "Secagem / Sol",
+              "image": "/icons/sun.svg"
+            },
+            {
+              "value": "leaf",
+              "label": "Natural / Sustentável",
+              "image": "/icons/leaf.svg"
+            },
+            {
+              "value": "mail",
+              "label": "Cartão / Carta",
+              "image": "/icons/mail.svg"
+            },
+            {
+              "value": "truck",
+              "label": "Frete / Entrega",
+              "image": "/icons/truck.svg"
+            },
+            {
+              "value": "package",
+              "label": "Embalagem / Pedido",
+              "image": "/icons/package.svg"
+            },
+            {
+              "value": "return",
+              "label": "Troca / Devolução",
+              "image": "/icons/return.svg"
+            },
+            {
+              "value": "card",
+              "label": "Cartão de crédito",
+              "image": "/icons/card.svg"
+            },
+            {
+              "value": "pix",
+              "label": "Pix",
+              "image": "/icons/pix.svg"
+            },
+            {
+              "value": "barcode",
+              "label": "Boleto",
+              "image": "/icons/barcode.svg"
+            },
+            {
+              "value": "lock",
+              "label": "Compra segura",
+              "image": "/icons/lock.svg"
+            },
+            {
+              "value": "shield",
+              "label": "Garantia",
+              "image": "/icons/shield.svg"
+            },
+            {
+              "value": "chat",
+              "label": "Atendimento",
+              "image": "/icons/chat.svg"
+            },
+            {
+              "value": "phone",
+              "label": "Telefone",
+              "image": "/icons/phone.svg"
+            },
+            {
+              "value": "gift",
+              "label": "Presente / Embrulho",
+              "image": "/icons/gift.svg"
+            },
+            {
+              "value": "clock",
+              "label": "Prazo / Tempo",
+              "image": "/icons/clock.svg"
+            },
+            {
+              "value": "star",
+              "label": "Qualidade / Avaliação",
+              "image": "/icons/star.svg"
+            },
+            {
+              "value": "heart",
+              "label": "Carinho / Cuidado",
+              "image": "/icons/heart.svg"
+            },
+            {
+              "value": "tag",
+              "label": "Preço / Etiqueta",
+              "image": "/icons/tag.svg"
+            },
+            {
+              "value": "percent",
+              "label": "Desconto",
+              "image": "/icons/percent.svg"
+            },
+            {
+              "value": "award",
+              "label": "Prêmio / Destaque",
+              "image": "/icons/award.svg"
+            },
+            {
+              "value": "pin",
+              "label": "Endereço / Retirada",
+              "image": "/icons/pin.svg"
+            },
+            {
+              "value": "store",
+              "label": "Loja física / Ateliê",
+              "image": "/icons/store.svg"
+            },
+            {
+              "value": "check",
+              "label": "Aprovado / Confirmado",
+              "image": "/icons/check.svg"
+            },
+            {
+              "value": "sparkle",
+              "label": "Novidade",
+              "image": "/icons/sparkle.svg"
+            }
+          ],
+          "display": "images",
+          "default": "leaf"
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "label": "Título"
+        },
+        {
+          "id": "text",
+          "type": "richtext",
+          "label": "Texto"
+        }
+      ],
+      "default": [
+        {
+          "icon": "leaf",
+          "title": "Materiais",
+          "text": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Matérias-primas naturais, escolhidas a dedo e trabalhadas à mão, uma peça de cada vez."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "icon": "heart",
+          "title": "Cuidados",
+          "text": [
+            {
+              "type": "paragraph",
+              "children": [
+                {
+                  "text": "Limpe com um pano macio e seco. Evite produtos abrasivos e mudanças bruscas de temperatura."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "help": "Textos que valem para todas as peças. O que muda de peça para peça vai nas especificações do produto."
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "cards",
+          "label": "Cartões de papel"
+        },
+        {
+          "value": "index",
+          "label": "Fichas de arquivo"
+        }
+      ],
+      "default": "cards",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Papel"
+        },
+        {
+          "value": "surface",
+          "label": "Kraft"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Tinta"
+        }
+      ],
+      "default": "surface",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "edge",
+      "type": "select",
+      "label": "Bordas",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Retas"
+        },
+        {
+          "value": "torn",
+          "label": "Rasgadas"
+        },
+        {
+          "value": "wave",
+          "label": "Onduladas"
+        }
+      ],
+      "default": "torn",
+      "display": "buttons",
+      "visible_if": {
+        "scheme": [
+          "surface",
+          "accent",
+          "contrast"
+        ]
+      },
+      "help": "Com cor própria, a seção ganha as bordas de papel rasgado ou onduladas, em cima e embaixo."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

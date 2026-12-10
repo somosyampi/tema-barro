@@ -1,0 +1,86 @@
+{
+  "name": "Cabeçalho",
+  "icon": "header",
+  "pages": [],
+  "groups": [
+    "header"
+  ],
+  "static": true,
+  "settings": [
+    {
+      "id": "divider",
+      "type": "boolean",
+      "label": "Pesponto embaixo do cabeçalho",
+      "group": "Layout",
+      "default": true,
+      "help": "O estilo do cabeçalho e do menu fica nas configurações do tema, para os estilos prontos o trocarem."
+    },
+    {
+      "id": "seal_text",
+      "type": "text",
+      "label": "Texto do selo",
+      "group": "Layout",
+      "default": "feito à mão com tempo",
+      "help": "No estilo Selo, o texto que corre em volta do selo redondo. Vazio, o selo some."
+    },
+    {
+      "id": "tagline",
+      "type": "text",
+      "label": "Frase sob o logo",
+      "group": "Layout",
+      "default": "Ateliê de peças feitas à mão",
+      "help": "No estilo Lateral, a frase pequena embaixo do logo."
+    },
+    {
+      "id": "promotions",
+      "type": "boolean",
+      "label": "Promoções no menu",
+      "group": "Menu",
+      "default": true
+    },
+    {
+      "id": "pages",
+      "type": "boolean",
+      "label": "Páginas de atendimento na gaveta",
+      "group": "Menu",
+      "default": true
+    },
+    {
+      "id": "search_placeholder",
+      "type": "text",
+      "label": "Texto do campo",
+      "group": "Busca",
+      "default": "Busque uma peça ou um presente"
+    },
+    {
+      "id": "search_complete",
+      "type": "boolean",
+      "label": "Sugestões enquanto digita",
+      "group": "Busca",
+      "default": true
+    },
+    {
+      "id": "search_popular",
+      "type": "boolean",
+      "label": "Mais buscados ao abrir a busca",
+      "group": "Busca",
+      "default": true,
+      "help": "Os termos que os clientes mais buscam na loja. Numa loja nova, a lista começa vazia."
+    },
+    {
+      "id": "search_terms",
+      "type": "textarea",
+      "label": "Termos sugeridos",
+      "group": "Busca",
+      "placeholder": "Caneca de cerâmica\nVela de soja",
+      "help": "Um termo por linha. Aparecem ao abrir a busca, antes dos mais buscados."
+    },
+    {
+      "id": "search_title",
+      "type": "text",
+      "label": "Título das sugestões",
+      "group": "Busca",
+      "default": "Mais buscados"
+    }
+  ]
+}

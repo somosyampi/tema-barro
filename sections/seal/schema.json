@@ -1,0 +1,239 @@
+{
+  "name": "Selo do ateliê",
+  "icon": "badge-check",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "seal_text",
+      "type": "text",
+      "label": "Texto do selo",
+      "group": "Conteúdo",
+      "default": "feito à mão · garantia do ateliê"
+    },
+    {
+      "id": "seal_icon",
+      "type": "select",
+      "label": "Centro do selo",
+      "group": "Conteúdo",
+      "options": [
+        {
+          "value": "hand",
+          "label": "Feito à mão",
+          "image": "/icons/hand.svg"
+        },
+        {
+          "value": "vase",
+          "label": "Cerâmica / Vaso",
+          "image": "/icons/vase.svg"
+        },
+        {
+          "value": "flame",
+          "label": "Vela / Forno",
+          "image": "/icons/flame.svg"
+        },
+        {
+          "value": "cup",
+          "label": "Café / Xícara",
+          "image": "/icons/cup.svg"
+        },
+        {
+          "value": "drop",
+          "label": "Cosmético / Gota",
+          "image": "/icons/drop.svg"
+        },
+        {
+          "value": "pen",
+          "label": "Papelaria / Caneta",
+          "image": "/icons/pen.svg"
+        },
+        {
+          "value": "scissors",
+          "label": "Costura / Recorte",
+          "image": "/icons/scissors.svg"
+        },
+        {
+          "value": "sun",
+          "label": "Secagem / Sol",
+          "image": "/icons/sun.svg"
+        },
+        {
+          "value": "leaf",
+          "label": "Natural / Sustentável",
+          "image": "/icons/leaf.svg"
+        },
+        {
+          "value": "mail",
+          "label": "Cartão / Carta",
+          "image": "/icons/mail.svg"
+        },
+        {
+          "value": "shield",
+          "label": "Garantia",
+          "image": "/icons/shield.svg"
+        },
+        {
+          "value": "heart",
+          "label": "Carinho",
+          "image": "/icons/heart.svg"
+        },
+        {
+          "value": "star",
+          "label": "Qualidade",
+          "image": "/icons/star.svg"
+        }
+      ],
+      "display": "images",
+      "default": "hand"
+    },
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Garantia do ateliê"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Chegou com defeito? *A gente resolve*",
+      "help": "Entre asteriscos, um trecho sai em itálico e sublinhado à mão."
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Embalamos cada peça com cuidado. Se ela chegar quebrada ou com defeito, fale com a gente: trocamos ou devolvemos o seu dinheiro."
+    },
+    {
+      "id": "points",
+      "type": "textarea",
+      "label": "Destaques",
+      "group": "Conteúdo",
+      "default": "Devolução em até 7 dias após o recebimento\nEmbalagem reforçada\nAtendimento de quem fez a peça",
+      "help": "Um por linha, até quatro. Escreva só o que a loja cumpre."
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do link",
+      "group": "Conteúdo",
+      "default": "Ler a política de trocas"
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "side",
+          "label": "Selo ao lado"
+        },
+        {
+          "value": "center",
+          "label": "Selo no alto, centralizado"
+        }
+      ],
+      "default": "side",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Papel"
+        },
+        {
+          "value": "surface",
+          "label": "Kraft"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Tinta"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "edge",
+      "type": "select",
+      "label": "Bordas",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Retas"
+        },
+        {
+          "value": "torn",
+          "label": "Rasgadas"
+        },
+        {
+          "value": "wave",
+          "label": "Onduladas"
+        }
+      ],
+      "default": "none",
+      "display": "buttons",
+      "visible_if": {
+        "scheme": [
+          "surface",
+          "accent",
+          "contrast"
+        ]
+      },
+      "help": "Com cor própria, a seção ganha as bordas de papel rasgado ou onduladas, em cima e embaixo."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

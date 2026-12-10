@@ -1,0 +1,255 @@
+{
+  "name": "Banner principal",
+  "icon": "principal-banner",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page"
+  ],
+  "settings": [
+    {
+      "id": "banners",
+      "type": "banners",
+      "label": "Fotos",
+      "max": 3,
+      "help": "Na colagem, até três fotos, coladas uma sobre a outra; o nome de cada banner vira a legenda. Nos outros layouts, com mais de uma, elas passam de lado."
+    },
+    {
+      "id": "layout",
+      "type": "select",
+      "label": "Layout",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "collage",
+          "label": "Colagem: fotos coladas ao lado do texto",
+          "image": "/editor/banner-colagem.svg"
+        },
+        {
+          "value": "frame",
+          "label": "Moldura orgânica, com selo",
+          "image": "/editor/banner-moldura.svg"
+        },
+        {
+          "value": "note",
+          "label": "Bilhete sobre a foto",
+          "image": "/editor/banner-bilhete.svg"
+        },
+        {
+          "value": "full",
+          "label": "Só a arte",
+          "image": "/editor/banner-arte.svg"
+        }
+      ],
+      "default": "collage",
+      "display": "images",
+      "help": "Sem foto, a colagem e a moldura mostram ilustrações do tema. Só a arte mostra o banner inteiro, para artes que já trazem o texto."
+    },
+    {
+      "id": "art",
+      "type": "select",
+      "label": "Ilustração sem foto",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "mix",
+          "label": "Vaso, xícara e vela"
+        },
+        {
+          "value": "vase",
+          "label": "Vaso"
+        },
+        {
+          "value": "cup",
+          "label": "Xícara"
+        },
+        {
+          "value": "candle",
+          "label": "Vela"
+        },
+        {
+          "value": "bowls",
+          "label": "Tigelas"
+        },
+        {
+          "value": "notebook",
+          "label": "Caderno"
+        },
+        {
+          "value": "gift",
+          "label": "Presente"
+        }
+      ],
+      "default": "mix",
+      "visible_if": {
+        "layout": [
+          "collage",
+          "frame"
+        ]
+      }
+    },
+    {
+      "id": "flip",
+      "type": "boolean",
+      "label": "Fotos à esquerda",
+      "group": "Layout",
+      "default": false,
+      "visible_if": {
+        "layout": [
+          "collage",
+          "frame"
+        ]
+      }
+    },
+    {
+      "id": "height",
+      "type": "select",
+      "label": "Altura",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "auto",
+          "label": "Adaptável"
+        },
+        {
+          "value": "m",
+          "label": "Média"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons",
+      "visible_if": {
+        "layout": [
+          "collage",
+          "frame",
+          "note"
+        ]
+      }
+    },
+    {
+      "id": "overlay",
+      "type": "number",
+      "label": "Escurecer a foto (%)",
+      "group": "Layout",
+      "min": 0,
+      "max": 60,
+      "step": 5,
+      "default": 10,
+      "visible_if": {
+        "layout": "note"
+      }
+    },
+    {
+      "id": "full_width",
+      "type": "boolean",
+      "label": "De ponta a ponta",
+      "group": "Layout",
+      "default": true,
+      "visible_if": {
+        "layout": [
+          "note",
+          "full"
+        ]
+      }
+    },
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Ateliê de cerâmica e objetos feitos à mão"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Feito à mão, *sem pressa*",
+      "help": "Entre asteriscos, um trecho sai em itálico e sublinhado à mão."
+    },
+    {
+      "id": "text",
+      "type": "textarea",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": "Peças de cerâmica, velas e papelaria feitas uma a uma, em lotes pequenos. Cada uma leva o tempo que precisa e chega embrulhada para presente."
+    },
+    {
+      "id": "points",
+      "type": "textarea",
+      "label": "Destaques",
+      "group": "Conteúdo",
+      "default": "Peças únicas\nLotes pequenos\nEmbrulho para presente",
+      "help": "Um por linha, até três, com um tique ao lado. Vazio, somem."
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do botão",
+      "group": "Botões",
+      "default": "Ver as peças",
+      "help": "Vazio, o botão não aparece."
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link do botão",
+      "group": "Botões",
+      "help": "Vazio, leva à primeira categoria da loja."
+    },
+    {
+      "id": "cta2_label",
+      "type": "text",
+      "label": "Texto do link",
+      "group": "Botões",
+      "default": "Conheça o ateliê",
+      "help": "Um link sublinhado, ao lado do botão."
+    },
+    {
+      "id": "cta2_link",
+      "type": "url",
+      "label": "Link",
+      "group": "Botões"
+    },
+    {
+      "id": "seal_text",
+      "type": "text",
+      "label": "Texto do selo",
+      "group": "Selo",
+      "default": "feito à mão · lote pequeno",
+      "help": "Na colagem e na moldura, um selo redondo sobre as fotos. Vazio, some."
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Papel"
+        },
+        {
+          "value": "surface",
+          "label": "Kraft"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Tinta"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    }
+  ]
+}

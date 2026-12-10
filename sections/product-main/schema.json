@@ -1,0 +1,545 @@
+{
+  "name": "Produto",
+  "icon": "shirt",
+  "pages": [
+    "product"
+  ],
+  "static": true,
+  "settings": [
+    {
+      "id": "image_fit",
+      "type": "select",
+      "label": "Ajuste da foto",
+      "group": "Fotos",
+      "options": [
+        {
+          "value": "contain",
+          "label": "Inteira"
+        },
+        {
+          "value": "cover",
+          "label": "Preenchendo"
+        }
+      ],
+      "default": "contain",
+      "display": "buttons"
+    },
+    {
+      "id": "captions",
+      "type": "boolean",
+      "label": "Legendas nas fotos",
+      "group": "Fotos",
+      "default": true,
+      "help": "Fig. 1, Fig. 2… com o nome da peça, como num caderno de ateliê."
+    },
+    {
+      "id": "show_breadcrumbs",
+      "type": "boolean",
+      "label": "Trilha de navegação",
+      "group": "Informações",
+      "default": true
+    },
+    {
+      "id": "show_brand",
+      "type": "boolean",
+      "label": "Marca",
+      "group": "Informações",
+      "default": true
+    },
+    {
+      "id": "show_ratings",
+      "type": "boolean",
+      "label": "Nota das avaliações",
+      "group": "Informações",
+      "default": true
+    },
+    {
+      "id": "show_installments",
+      "type": "boolean",
+      "label": "Parcelas",
+      "group": "Informações",
+      "default": true
+    },
+    {
+      "id": "show_warranty",
+      "type": "boolean",
+      "label": "Garantia",
+      "group": "Informações",
+      "default": true
+    },
+    {
+      "id": "add_label",
+      "type": "text",
+      "label": "Texto do botão de compra",
+      "group": "Compra",
+      "default": "Adicionar à sacola"
+    },
+    {
+      "id": "low_stock",
+      "type": "number",
+      "label": "Aviso de estoque baixo",
+      "group": "Compra",
+      "min": 0,
+      "max": 20,
+      "step": 1,
+      "default": 5,
+      "help": "Com até quantas unidades o produto avisa que está acabando; 0 desliga o aviso."
+    },
+    {
+      "id": "trust",
+      "type": "list",
+      "label": "Garantias perto do botão",
+      "group": "Compra",
+      "max": 4,
+      "fields": [
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Ícone",
+          "options": [
+            {
+              "value": "hand",
+              "label": "Feito à mão",
+              "image": "/icons/hand.svg"
+            },
+            {
+              "value": "vase",
+              "label": "Cerâmica / Vaso",
+              "image": "/icons/vase.svg"
+            },
+            {
+              "value": "flame",
+              "label": "Vela / Forno",
+              "image": "/icons/flame.svg"
+            },
+            {
+              "value": "cup",
+              "label": "Café / Xícara",
+              "image": "/icons/cup.svg"
+            },
+            {
+              "value": "drop",
+              "label": "Cosmético / Gota",
+              "image": "/icons/drop.svg"
+            },
+            {
+              "value": "pen",
+              "label": "Papelaria / Caneta",
+              "image": "/icons/pen.svg"
+            },
+            {
+              "value": "scissors",
+              "label": "Costura / Recorte",
+              "image": "/icons/scissors.svg"
+            },
+            {
+              "value": "sun",
+              "label": "Secagem / Sol",
+              "image": "/icons/sun.svg"
+            },
+            {
+              "value": "leaf",
+              "label": "Natural / Sustentável",
+              "image": "/icons/leaf.svg"
+            },
+            {
+              "value": "mail",
+              "label": "Cartão / Carta",
+              "image": "/icons/mail.svg"
+            },
+            {
+              "value": "truck",
+              "label": "Frete / Entrega",
+              "image": "/icons/truck.svg"
+            },
+            {
+              "value": "package",
+              "label": "Embalagem / Pedido",
+              "image": "/icons/package.svg"
+            },
+            {
+              "value": "return",
+              "label": "Troca / Devolução",
+              "image": "/icons/return.svg"
+            },
+            {
+              "value": "card",
+              "label": "Cartão de crédito",
+              "image": "/icons/card.svg"
+            },
+            {
+              "value": "pix",
+              "label": "Pix",
+              "image": "/icons/pix.svg"
+            },
+            {
+              "value": "barcode",
+              "label": "Boleto",
+              "image": "/icons/barcode.svg"
+            },
+            {
+              "value": "lock",
+              "label": "Compra segura",
+              "image": "/icons/lock.svg"
+            },
+            {
+              "value": "shield",
+              "label": "Garantia",
+              "image": "/icons/shield.svg"
+            },
+            {
+              "value": "chat",
+              "label": "Atendimento",
+              "image": "/icons/chat.svg"
+            },
+            {
+              "value": "phone",
+              "label": "Telefone",
+              "image": "/icons/phone.svg"
+            },
+            {
+              "value": "gift",
+              "label": "Presente / Embrulho",
+              "image": "/icons/gift.svg"
+            },
+            {
+              "value": "clock",
+              "label": "Prazo / Tempo",
+              "image": "/icons/clock.svg"
+            },
+            {
+              "value": "star",
+              "label": "Qualidade / Avaliação",
+              "image": "/icons/star.svg"
+            },
+            {
+              "value": "heart",
+              "label": "Carinho / Cuidado",
+              "image": "/icons/heart.svg"
+            },
+            {
+              "value": "tag",
+              "label": "Preço / Etiqueta",
+              "image": "/icons/tag.svg"
+            },
+            {
+              "value": "percent",
+              "label": "Desconto",
+              "image": "/icons/percent.svg"
+            },
+            {
+              "value": "award",
+              "label": "Prêmio / Destaque",
+              "image": "/icons/award.svg"
+            },
+            {
+              "value": "pin",
+              "label": "Endereço / Retirada",
+              "image": "/icons/pin.svg"
+            },
+            {
+              "value": "store",
+              "label": "Loja física / Ateliê",
+              "image": "/icons/store.svg"
+            },
+            {
+              "value": "check",
+              "label": "Aprovado / Confirmado",
+              "image": "/icons/check.svg"
+            },
+            {
+              "value": "sparkle",
+              "label": "Novidade",
+              "image": "/icons/sparkle.svg"
+            }
+          ],
+          "display": "images",
+          "default": "check"
+        },
+        {
+          "id": "text",
+          "type": "text",
+          "label": "Texto"
+        }
+      ],
+      "default": [
+        {
+          "icon": "hand",
+          "text": "Feita à mão no nosso ateliê"
+        },
+        {
+          "icon": "return",
+          "text": "Devolução em até 7 dias após o recebimento"
+        },
+        {
+          "icon": "lock",
+          "text": "Pagamento seguro"
+        }
+      ]
+    },
+    {
+      "id": "unique_title",
+      "type": "text",
+      "label": "Título da nota",
+      "group": "Notas do ateliê",
+      "default": "Cada peça é única"
+    },
+    {
+      "id": "unique_text",
+      "type": "textarea",
+      "label": "Nota sobre a peça",
+      "group": "Notas do ateliê",
+      "default": "Feita à mão, ela pode ter pequenas variações de cor, textura e medida em relação à foto. É isso que a torna só sua.",
+      "help": "Vazia, a nota some."
+    },
+    {
+      "id": "gift_title",
+      "type": "text",
+      "label": "Título do presente",
+      "group": "Notas do ateliê",
+      "default": "Embrulho para presente"
+    },
+    {
+      "id": "gift_text",
+      "type": "textarea",
+      "label": "Texto do presente",
+      "group": "Notas do ateliê",
+      "default": "Vai presentear? Embrulhamos em papel kraft, com barbante e um cartão escrito à mão.",
+      "help": "Vazio, some."
+    },
+    {
+      "id": "show_cashback",
+      "type": "boolean",
+      "label": "Cashback",
+      "group": "Destaques",
+      "default": true,
+      "help": "As faixas de cashback vêm das configurações da loja. O valor sai do preço da variação escolhida."
+    },
+    {
+      "id": "cashback_format",
+      "type": "select",
+      "label": "Formato do cashback",
+      "group": "Destaques",
+      "display": "buttons",
+      "visible_if": {
+        "show_cashback": true
+      },
+      "options": [
+        {
+          "value": "auto",
+          "label": "Automático"
+        },
+        {
+          "value": "percent",
+          "label": "Percentual"
+        },
+        {
+          "value": "value",
+          "label": "Reais"
+        }
+      ],
+      "default": "auto",
+      "help": "Automático mostra o valor em reais quando ele chega ao limite abaixo, e o percentual quando não chega."
+    },
+    {
+      "id": "cashback_threshold",
+      "type": "number",
+      "label": "Limite do automático (R$)",
+      "group": "Destaques",
+      "visible_if": {
+        "show_cashback": true,
+        "cashback_format": "auto"
+      },
+      "min": 0,
+      "max": 500,
+      "step": 0.5,
+      "default": 5
+    },
+    {
+      "id": "cashback_text",
+      "type": "text",
+      "label": "Texto do cashback",
+      "group": "Destaques",
+      "visible_if": {
+        "show_cashback": true
+      },
+      "default": "Ganhe {cashback} de cashback",
+      "help": "{cashback} vira o cashback no formato escolhido; {percentual}, o percentual; {valor}, o valor em reais."
+    },
+    {
+      "id": "cashback_from",
+      "type": "boolean",
+      "label": "Avisar a partir de que valor vale o cashback",
+      "group": "Destaques",
+      "visible_if": {
+        "show_cashback": true
+      },
+      "default": false,
+      "help": "Nos produtos que custam menos que o mínimo da primeira faixa."
+    },
+    {
+      "id": "cashback_from_text",
+      "type": "text",
+      "label": "Texto do aviso",
+      "group": "Destaques",
+      "visible_if": {
+        "show_cashback": true,
+        "cashback_from": true
+      },
+      "default": "Ganhe {percentual} de cashback em compras a partir de {minimo}",
+      "help": "{percentual} vira o percentual; {minimo}, o valor mínimo da compra."
+    },
+    {
+      "id": "show_tiers",
+      "type": "boolean",
+      "label": "Desconto por quantidade",
+      "group": "Destaques",
+      "default": true,
+      "help": "Os descontos por quantidade cadastrados no produto."
+    },
+    {
+      "id": "tiers_title",
+      "type": "text",
+      "label": "Título do desconto por quantidade",
+      "group": "Destaques",
+      "visible_if": {
+        "show_tiers": true
+      },
+      "default": "Leve mais, pague menos"
+    },
+    {
+      "id": "tiers_style",
+      "type": "select",
+      "label": "Estilo dos descontos",
+      "group": "Destaques",
+      "display": "buttons",
+      "options": [
+        {
+          "value": "list",
+          "label": "Lista"
+        },
+        {
+          "value": "cards",
+          "label": "Lado a lado"
+        }
+      ],
+      "default": "cards",
+      "help": "Vale também para o desconto pelo valor da compra."
+    },
+    {
+      "id": "show_spend",
+      "type": "boolean",
+      "label": "Desconto pelo valor da compra",
+      "group": "Destaques",
+      "default": true,
+      "help": "As faixas de desconto pelo valor da compra que valem para este produto."
+    },
+    {
+      "id": "spend_title",
+      "type": "text",
+      "label": "Título do desconto pelo valor",
+      "group": "Destaques",
+      "visible_if": {
+        "show_spend": true
+      },
+      "default": "Desconto pelo valor da compra"
+    },
+    {
+      "id": "spend_note",
+      "type": "text",
+      "label": "Nota do desconto pelo valor",
+      "group": "Destaques",
+      "visible_if": {
+        "show_spend": true
+      },
+      "default": "Em produtos participantes",
+      "help": "Vazia, a nota some: deixe vazia quando o desconto vale para a loja toda."
+    },
+    {
+      "id": "show_kits",
+      "type": "boolean",
+      "label": "Kits",
+      "group": "Destaques",
+      "default": true,
+      "help": "Os kits do catálogo que levam este produto."
+    },
+    {
+      "id": "kits_title",
+      "type": "text",
+      "label": "Título dos kits",
+      "group": "Destaques",
+      "visible_if": {
+        "show_kits": true
+      },
+      "default": "Leve o kit"
+    },
+    {
+      "id": "show_video",
+      "type": "boolean",
+      "label": "Vídeo do produto",
+      "group": "Conteúdo",
+      "default": true
+    },
+    {
+      "id": "story_eyebrow",
+      "type": "text",
+      "label": "Sobretítulo da história",
+      "group": "Conteúdo",
+      "default": "A história da peça",
+      "help": "No layout editorial, a descrição do produto vira a história da peça, em texto largo, embaixo da compra."
+    },
+    {
+      "id": "story_title",
+      "type": "text",
+      "label": "Título da história",
+      "group": "Conteúdo",
+      "default": "Feita à mão, *do começo ao fim*"
+    },
+    {
+      "id": "description_open",
+      "type": "boolean",
+      "label": "Descrição aberta",
+      "group": "Conteúdo",
+      "default": true,
+      "help": "Nos layouts duas colunas e colagem, com a descrição em acordeão."
+    },
+    {
+      "id": "show_specifications",
+      "type": "boolean",
+      "label": "Detalhes",
+      "group": "Conteúdo",
+      "default": true,
+      "help": "As especificações do cadastro do produto, como material e medidas."
+    },
+    {
+      "id": "show_shipping",
+      "type": "boolean",
+      "label": "Entrega e trocas",
+      "group": "Conteúdo",
+      "default": true
+    },
+    {
+      "id": "shipping_title",
+      "type": "text",
+      "label": "Título de entrega e trocas",
+      "group": "Conteúdo",
+      "default": "Entrega e trocas"
+    },
+    {
+      "id": "shipping_text",
+      "type": "richtext",
+      "label": "Texto de entrega e trocas",
+      "group": "Conteúdo",
+      "default": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "O frete e o prazo de entrega são calculados no checkout, a partir do seu CEP."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

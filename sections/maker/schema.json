@@ -1,0 +1,239 @@
+{
+  "name": "Quem faz",
+  "icon": "heart",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "settings": [
+    {
+      "id": "image",
+      "type": "image",
+      "label": "Foto",
+      "group": "Conteúdo",
+      "help": "As mãos trabalhando, o ateliê ou um retrato. Vazia, vale a ilustração."
+    },
+    {
+      "id": "art",
+      "type": "select",
+      "label": "Ilustração sem foto",
+      "group": "Conteúdo",
+      "options": [
+        {
+          "value": "vase",
+          "label": "Vaso"
+        },
+        {
+          "value": "cup",
+          "label": "Xícara"
+        },
+        {
+          "value": "candle",
+          "label": "Vela"
+        },
+        {
+          "value": "bowls",
+          "label": "Tigelas"
+        },
+        {
+          "value": "notebook",
+          "label": "Caderno"
+        },
+        {
+          "value": "gift",
+          "label": "Presente"
+        }
+      ],
+      "default": "bowls"
+    },
+    {
+      "id": "caption",
+      "type": "text",
+      "label": "Legenda da foto",
+      "group": "Conteúdo",
+      "default": "O ateliê, numa manhã de fornada"
+    },
+    {
+      "id": "eyebrow",
+      "type": "text",
+      "label": "Sobretítulo",
+      "group": "Conteúdo",
+      "default": "Quem faz"
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "label": "Título",
+      "group": "Conteúdo",
+      "default": "Prazer, a gente faz *cada peça*",
+      "help": "Entre asteriscos, um trecho sai em itálico e sublinhado à mão."
+    },
+    {
+      "id": "text",
+      "type": "richtext",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "default": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Começamos numa mesa de cozinha, com um saco de barro e muita vontade de aprender. Hoje somos um ateliê pequeno, que trabalha em lotes e sem pressa."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "text": "Conte aqui a sua história: como começou, onde trabalha e o que torna as suas peças especiais."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "signature",
+      "type": "text",
+      "label": "Assinatura",
+      "group": "Conteúdo",
+      "default": "Ana e Téo, do ateliê"
+    },
+    {
+      "id": "facts",
+      "type": "textarea",
+      "label": "Fatos do ateliê",
+      "group": "Conteúdo",
+      "default": "Ateliê próprio\nLotes pequenos\nMatéria-prima escolhida a dedo",
+      "help": "Um por linha, até quatro. Vazio, somem."
+    },
+    {
+      "id": "cta_label",
+      "type": "text",
+      "label": "Texto do link",
+      "group": "Conteúdo",
+      "default": "Conheça a nossa história"
+    },
+    {
+      "id": "cta_link",
+      "type": "url",
+      "label": "Link",
+      "group": "Conteúdo"
+    },
+    {
+      "id": "flip",
+      "type": "boolean",
+      "label": "Foto à direita",
+      "group": "Layout",
+      "default": false
+    },
+    {
+      "id": "frame",
+      "type": "select",
+      "label": "Moldura da foto",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "taped",
+          "label": "Colada com fita"
+        },
+        {
+          "value": "arch",
+          "label": "Arco"
+        },
+        {
+          "value": "blob",
+          "label": "Forma orgânica"
+        }
+      ],
+      "default": "taped",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Papel"
+        },
+        {
+          "value": "surface",
+          "label": "Kraft"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Tinta"
+        }
+      ],
+      "default": "bg",
+      "help": "Os tons vêm das cores do tema; trocar lá muda todas as seções."
+    },
+    {
+      "id": "edge",
+      "type": "select",
+      "label": "Bordas",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Retas"
+        },
+        {
+          "value": "torn",
+          "label": "Rasgadas"
+        },
+        {
+          "value": "wave",
+          "label": "Onduladas"
+        }
+      ],
+      "default": "none",
+      "display": "buttons",
+      "visible_if": {
+        "scheme": [
+          "surface",
+          "accent",
+          "contrast"
+        ]
+      },
+      "help": "Com cor própria, a seção ganha as bordas de papel rasgado ou onduladas, em cima e embaixo."
+    },
+    {
+      "id": "padding",
+      "type": "select",
+      "label": "Espaço em volta",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "none",
+          "label": "Nenhum"
+        },
+        {
+          "value": "s",
+          "label": "Pequeno"
+        },
+        {
+          "value": "m",
+          "label": "Médio"
+        },
+        {
+          "value": "l",
+          "label": "Grande"
+        }
+      ],
+      "default": "m",
+      "display": "buttons"
+    }
+  ]
+}

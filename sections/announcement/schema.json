@@ -1,0 +1,46 @@
+{
+  "name": "Barra de aviso",
+  "icon": "megaphone",
+  "pages": [],
+  "groups": [
+    "header"
+  ],
+  "settings": [
+    {
+      "id": "text",
+      "type": "text",
+      "label": "Texto",
+      "help": "Vazio, mostra as condições de pagamento da loja.",
+      "placeholder": "Frete grátis acima de R$ 299"
+    },
+    {
+      "id": "text2",
+      "type": "text",
+      "label": "Segundo texto",
+      "default": "Peças feitas à mão, em lotes pequenos",
+      "help": "Ao lado do primeiro, só no computador. Vazio, some."
+    },
+    {
+      "id": "link",
+      "type": "url",
+      "label": "Link"
+    },
+    {
+      "id": "only_home",
+      "type": "boolean",
+      "label": "Só na página inicial",
+      "default": false
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo",
+      "help": "Vazia, vale a cor da barra de aviso do tema."
+    },
+    {
+      "id": "color",
+      "type": "color",
+      "label": "Cor do texto"
+    }
+  ]
+}

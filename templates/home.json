@@ -1,0 +1,52 @@
+{
+  "sections": [
+    {
+      "id": "banner",
+      "type": "hero"
+    },
+    {
+      "id": "vantagens",
+      "type": "trust-bar"
+    },
+    {
+      "id": "categorias",
+      "type": "categories"
+    },
+    {
+      "id": "semana",
+      "type": "pieces"
+    },
+    {
+      "id": "etapas",
+      "type": "process"
+    },
+    {
+      "id": "quem-faz",
+      "type": "maker"
+    },
+    {
+      "id": "vitrine",
+      "type": "collection"
+    },
+    {
+      "id": "presente",
+      "type": "gift"
+    },
+    {
+      "id": "diario",
+      "type": "journal"
+    },
+    {
+      "id": "bilhetes",
+      "type": "notes"
+    },
+    {
+      "id": "duvidas",
+      "type": "faq"
+    },
+    {
+      "id": "cartas",
+      "type": "newsletter"
+    }
+  ]
+}

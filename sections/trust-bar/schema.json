@@ -1,0 +1,291 @@
+{
+  "name": "Faixa de vantagens",
+  "icon": "medal",
+  "pages": [
+    "home",
+    "product",
+    "listing",
+    "search",
+    "page",
+    "landing"
+  ],
+  "groups": [
+    "header",
+    "footer"
+  ],
+  "settings": [
+    {
+      "id": "items",
+      "type": "list",
+      "label": "Itens",
+      "max": 5,
+      "fields": [
+        {
+          "id": "icon",
+          "type": "select",
+          "label": "Ícone",
+          "options": [
+            {
+              "value": "hand",
+              "label": "Feito à mão",
+              "image": "/icons/hand.svg"
+            },
+            {
+              "value": "vase",
+              "label": "Cerâmica / Vaso",
+              "image": "/icons/vase.svg"
+            },
+            {
+              "value": "flame",
+              "label": "Vela / Forno",
+              "image": "/icons/flame.svg"
+            },
+            {
+              "value": "cup",
+              "label": "Café / Xícara",
+              "image": "/icons/cup.svg"
+            },
+            {
+              "value": "drop",
+              "label": "Cosmético / Gota",
+              "image": "/icons/drop.svg"
+            },
+            {
+              "value": "pen",
+              "label": "Papelaria / Caneta",
+              "image": "/icons/pen.svg"
+            },
+            {
+              "value": "scissors",
+              "label": "Costura / Recorte",
+              "image": "/icons/scissors.svg"
+            },
+            {
+              "value": "sun",
+              "label": "Secagem / Sol",
+              "image": "/icons/sun.svg"
+            },
+            {
+              "value": "leaf",
+              "label": "Natural / Sustentável",
+              "image": "/icons/leaf.svg"
+            },
+            {
+              "value": "mail",
+              "label": "Cartão / Carta",
+              "image": "/icons/mail.svg"
+            },
+            {
+              "value": "truck",
+              "label": "Frete / Entrega",
+              "image": "/icons/truck.svg"
+            },
+            {
+              "value": "package",
+              "label": "Embalagem / Pedido",
+              "image": "/icons/package.svg"
+            },
+            {
+              "value": "return",
+              "label": "Troca / Devolução",
+              "image": "/icons/return.svg"
+            },
+            {
+              "value": "card",
+              "label": "Cartão de crédito",
+              "image": "/icons/card.svg"
+            },
+            {
+              "value": "pix",
+              "label": "Pix",
+              "image": "/icons/pix.svg"
+            },
+            {
+              "value": "barcode",
+              "label": "Boleto",
+              "image": "/icons/barcode.svg"
+            },
+            {
+              "value": "lock",
+              "label": "Compra segura",
+              "image": "/icons/lock.svg"
+            },
+            {
+              "value": "shield",
+              "label": "Garantia",
+              "image": "/icons/shield.svg"
+            },
+            {
+              "value": "chat",
+              "label": "Atendimento",
+              "image": "/icons/chat.svg"
+            },
+            {
+              "value": "phone",
+              "label": "Telefone",
+              "image": "/icons/phone.svg"
+            },
+            {
+              "value": "gift",
+              "label": "Presente / Embrulho",
+              "image": "/icons/gift.svg"
+            },
+            {
+              "value": "clock",
+              "label": "Prazo / Tempo",
+              "image": "/icons/clock.svg"
+            },
+            {
+              "value": "star",
+              "label": "Qualidade / Avaliação",
+              "image": "/icons/star.svg"
+            },
+            {
+              "value": "heart",
+              "label": "Carinho / Cuidado",
+              "image": "/icons/heart.svg"
+            },
+            {
+              "value": "tag",
+              "label": "Preço / Etiqueta",
+              "image": "/icons/tag.svg"
+            },
+            {
+              "value": "percent",
+              "label": "Desconto",
+              "image": "/icons/percent.svg"
+            },
+            {
+              "value": "award",
+              "label": "Prêmio / Destaque",
+              "image": "/icons/award.svg"
+            },
+            {
+              "value": "pin",
+              "label": "Endereço / Retirada",
+              "image": "/icons/pin.svg"
+            },
+            {
+              "value": "store",
+              "label": "Loja física / Ateliê",
+              "image": "/icons/store.svg"
+            },
+            {
+              "value": "check",
+              "label": "Aprovado / Confirmado",
+              "image": "/icons/check.svg"
+            },
+            {
+              "value": "sparkle",
+              "label": "Novidade",
+              "image": "/icons/sparkle.svg"
+            }
+          ],
+          "display": "images",
+          "default": "truck"
+        },
+        {
+          "id": "text",
+          "type": "text",
+          "label": "Texto"
+        },
+        {
+          "id": "link",
+          "type": "url",
+          "label": "Link"
+        }
+      ],
+      "default": [
+        {
+          "icon": "truck",
+          "text": "Enviamos para todo o Brasil"
+        },
+        {
+          "icon": "card",
+          "text": "Parcele no cartão"
+        },
+        {
+          "icon": "gift",
+          "text": "Embrulho para presente"
+        },
+        {
+          "icon": "return",
+          "text": "Troca fácil"
+        }
+      ]
+    },
+    {
+      "id": "style",
+      "type": "select",
+      "label": "Estilo",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "stitch",
+          "label": "Faixa com pesponto"
+        },
+        {
+          "value": "tags",
+          "label": "Etiquetas"
+        }
+      ],
+      "default": "stitch",
+      "display": "buttons"
+    },
+    {
+      "id": "align",
+      "type": "select",
+      "label": "Distribuição",
+      "group": "Layout",
+      "options": [
+        {
+          "value": "center",
+          "label": "Juntos no centro"
+        },
+        {
+          "value": "spread",
+          "label": "Espalhados"
+        }
+      ],
+      "default": "spread",
+      "display": "buttons"
+    },
+    {
+      "id": "scheme",
+      "type": "select",
+      "label": "Cores da seção",
+      "group": "Estilo",
+      "options": [
+        {
+          "value": "bg",
+          "label": "Papel"
+        },
+        {
+          "value": "surface",
+          "label": "Kraft"
+        },
+        {
+          "value": "accent",
+          "label": "Acento"
+        },
+        {
+          "value": "contrast",
+          "label": "Tinta"
+        }
+      ],
+      "default": "surface"
+    },
+    {
+      "id": "background",
+      "type": "color",
+      "label": "Cor de fundo própria",
+      "group": "Estilo"
+    },
+    {
+      "id": "color",
+      "type": "color",
+      "label": "Cor do texto própria",
+      "group": "Estilo"
+    }
+  ]
+}
