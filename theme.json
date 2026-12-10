@@ -1,6 +1,6 @@
 {
   "name": "Barro",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "model": 2,
   "hosts": {
     "frame": [
@@ -52,9 +52,8 @@
       "estilos-prontos"
     ],
     "changes": [
-      "Primeira versão do Barro, com textura de papel, colagens, selos e sublinhados feitos à mão.",
-      "Página de produto editorial, seções de processo, de presente e de garantia e landing pages com comparativo e barra de compra fixa.",
-      "Três estilos prontos: Argila, Anil e Carvão."
+      "Todas as seções aparecem com ícone na lista do editor: algumas ficavam sem ele",
+      "CSS mais leve: as regras repetidas foram unidas e as que nunca valiam saíram, e cada página carrega menos código de estilo"
     ],
     "demo": "https://tema-barro.yampi-store.com",
     "images": [
