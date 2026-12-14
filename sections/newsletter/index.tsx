@@ -1,4 +1,4 @@
-import { whatsappUrl } from '@yampi/store-components/topbar'
+import { whatsappUrl } from '@useyampi/store-components/topbar'
 import { Block, Hint, Icon, Marked, route, type Props } from '../../src/shared'
 import Link from '../../src/shims/link'
 

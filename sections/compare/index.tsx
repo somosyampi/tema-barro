@@ -1,4 +1,4 @@
-import { OFFER_ID } from '@yampi/store-components/lib/landing'
+import { OFFER_ID } from '@useyampi/store-components/lib/landing'
 import { Block, Icon, Intro, route, type Props, type Settings } from '../../src/shared'
 import Link from '../../src/shims/link'
 
