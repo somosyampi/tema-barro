@@ -1,5 +1,5 @@
-import { OFFER_ID } from '@yampi/store-components/lib/landing'
-import { Prose } from '@yampi/store-components/prose'
+import { OFFER_ID } from '@useyampi/store-components/lib/landing'
+import { Prose } from '@useyampi/store-components/prose'
 import { Block, Marked, Rich, type Props } from '../../src/shared'
 import Image from '../../src/shims/image'
 

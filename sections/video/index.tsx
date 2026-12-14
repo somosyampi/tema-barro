@@ -1,4 +1,4 @@
-import { Video } from '@yampi/store-components/video'
+import { Video } from '@useyampi/store-components/video'
 import { Block, Hint, Intro, type Props } from '../../src/shared'
 import { Sketch } from '../../src/sketch'
 

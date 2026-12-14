@@ -1,4 +1,4 @@
-import { LandingCountdown } from '@yampi/store-components/landing-countdown'
+import { LandingCountdown } from '@useyampi/store-components/landing-countdown'
 import { Actions, Block, Marked, type Props } from '../../src/shared'
 import { Sketch } from '../../src/sketch'
 
